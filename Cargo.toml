@@ -1,0 +1,9 @@
+[package]
+name = "ghostsignals-bridge"
+version = "0.1.0"
+edition = "2021"
+description = "Market-mediated Kuramoto coupling: prediction market prices as adaptive coupling coefficients"
+
+[dependencies]
+consciousness-core = { path = "../consciousness-core" }
+rand = "0.8"
